@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# PowerPoint lock files
+~$*.pptx
+
+# Rendered slide previews (regenerable)
+slide-*.jpg
+slide-*.jpeg
+_qa_render.pdf
+*.pdf
+
+# Backup folder
+backup/
+
+# Misc
+Nouveau Document texte.txt
+.DS_Store
+Thumbs.db
